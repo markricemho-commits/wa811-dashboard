@@ -1,0 +1,85 @@
+{
+  "system": "Argus 3.0",
+  "run_at": "2026-12-05T02:52:59-08:00",
+  "run_url": "https://github.com/markricemho-commits/Argus-3.0/actions/runs/47510588869",
+  "overall": "OK",
+  "wa": {
+    "status": "OK",
+    "pull": "success",
+    "build": "success",
+    "check": "success",
+    "tickets": 47,
+    "companies": {
+      "G&J FIBER GROUP LLC": 22,
+      "MEDINA UNDERGROUND INC": 0,
+      "JR DRILLING SERVICES LLC": 0,
+      "STRATEGYHOUS": 0,
+      "RIGOR": 25,
+      "LV ELECTRIC AND PLUMBING": 0,
+      "LKL DIRECTIONAL DRILLING SER": 0,
+      "G-REED LLC": 0,
+      "CABLE JIMENEZ": 0,
+      "SDC UTILITIES LLC": 0,
+      "FIBERNET COMMUNICATIONS LLC": 0,
+      "UNDERGROUND UTILITY CONSTRUCTION LLC": 0,
+      "NORTHGATE INDUSTRIES": 0,
+      "NERYS UNDERGROUND": 0,
+      "JLP FIBER GROUP": 0
+    },
+    "size_mb": 33.62,
+    "problems": [],
+    "notes": [
+      "47 tickets, 2 companies, 2 city tabs, 2054 tiles",
+      "MEDINA UNDERGROUND INC: 0 tickets in the 45-day window",
+      "JR DRILLING SERVICES LLC: 0 tickets in the 45-day window",
+      "STRATEGYHOUS: 0 tickets in the 45-day window",
+      "LV ELECTRIC AND PLUMBING: 0 tickets in the 45-day window",
+      "LKL DIRECTIONAL DRILLING SER: 0 tickets in the 45-day window",
+      "G-REED LLC: 0 tickets in the 45-day window",
+      "CABLE JIMENEZ: 0 tickets in the 45-day window",
+      "SDC UTILITIES LLC: 0 tickets in the 45-day window",
+      "FIBERNET COMMUNICATIONS LLC: 0 tickets in the 45-day window",
+      "UNDERGROUND UTILITY CONSTRUCTION LLC: 0 tickets in the 45-day window",
+      "NORTHGATE INDUSTRIES: 0 tickets in the 45-day window",
+      "NERYS UNDERGROUND: 0 tickets in the 45-day window",
+      "JLP FIBER GROUP: 0 tickets in the 45-day window"
+    ]
+  },
+  "tx": {
+    "status": "OK",
+    "pull": "success",
+    "build": "success",
+    "check": "success",
+    "tickets": 622,
+    "companies": {
+      "G-REED LLC": 97,
+      "LV ELECTRIC AND PLUMBING": 37,
+      "G&J FIBER GROUP": 246,
+      "CABLE JIMENEZ": 13,
+      "SDC UTILITIES LLC": 49,
+      "FIBERNET COMMUNICATIONS LLC": 63,
+      "UNDERGROUND UTILITY CONSTRUCTION LLC": 4,
+      "MEDINA UNDERGROUND INC": 0,
+      "NORTHGATE INDUSTRIES": 80,
+      "NERYS UNDERGROUND": 33,
+      "RIGOR BORING": 0,
+      "STRATEGYHOUS": 0,
+      "LKL DIRECTIONAL DRILLING": 0,
+      "JLP FIBER GROUP": 0
+    },
+    "size_mb": 21.53,
+    "problems": [],
+    "notes": [
+      "622 tickets, 1613 tiles"
+    ]
+  },
+  "problems": [],
+  "wa811": {
+    "status": "ok",
+    "detail": "47 tickets pulled, dashboard built and checked by Argus 3.0"
+  },
+  "tx811": {
+    "status": "ok",
+    "detail": "622 tickets pulled, dashboard built and checked by Argus 3.0"
+  }
+}
