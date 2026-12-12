@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "generated": "December 12, 2026",
+  "window": "December 12, 2026 – December 22, 2026",
+  "doc_date": "12-12-2026",
+  "days": 10,
+  "work_complete_hidden": 0
+ },
+ "report": {
+  "G&J FIBER GROUP LLC": [
+   {
+    "date": "Friday, December 18, 2026",
+    "tickets": [
+     {
+      "ticket": "26511268",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "4604 KENT CT",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/18/26 09:30 am",
+      "issue": "11/03/26 09:22 am",
+      "opens": []
+     }
+    ]
+   }
+  ],
+  "RIGOR BORING LLC": [
+   {
+    "date": "Monday, December 21, 2026",
+    "tickets": [
+     {
+      "ticket": "26518214",
+      "company": "RIGOR BORING LLC",
+      "loc": "27205 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "12/21/26 01:45 pm",
+      "issue": "11/06/26 02:34 pm",
+      "opens": []
+     }
+    ]
+   }
+  ]
+ }
+}
