@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "generated": "December 19, 2026",
+  "window": "December 19, 2026 – December 29, 2026",
+  "doc_date": "12-19-2026",
+  "days": 10,
+  "work_complete_hidden": 0
+ },
+ "report": {
+  "G&J FIBER GROUP LLC": [
+   {
+    "date": "Friday, December 25, 2026",
+    "tickets": [
+     {
+      "ticket": "26521685",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26610 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 06:45 am",
+      "issue": "11/10/26 06:39 am",
+      "opens": []
+     },
+     {
+      "ticket": "26521690",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "BRISTOL CT",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 06:45 am",
+      "issue": "11/10/26 06:44 am",
+      "opens": []
+     },
+     {
+      "ticket": "26521698",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26626 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:00 am",
+      "issue": "11/10/26 06:51 am",
+      "opens": [
+       "PUGE03 (Not Marked, Access Denied)",
+       "PUGG03 (Not Marked, Access Denied)"
+      ]
+     },
+     {
+      "ticket": "26521705",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26624 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:15 am",
+      "issue": "11/10/26 07:02 am",
+      "opens": []
+     },
+     {
+      "ticket": "26521708",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26720 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:15 am",
+      "issue": "11/10/26 07:06 am",
+      "opens": []
+     },
+     {
+      "ticket": "26521718",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26726 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:15 am",
+      "issue": "11/10/26 07:11 am",
+      "opens": [
+       "PUGG03 (Not Marked, Access Denied)"
+      ]
+     },
+     {
+      "ticket": "26521732",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "26806 CARNABY WAY",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:30 am",
+      "issue": "11/10/26 07:17 am",
+      "opens": []
+     },
+     {
+      "ticket": "26521742",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "4623 FENWICK CT",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:30 am",
+      "issue": "11/10/26 07:23 am",
+      "opens": [
+       "PUGG03 (Not Marked, Access Denied)"
+      ]
+     },
+     {
+      "ticket": "26521755",
+      "company": "G&J FIBER GROUP LLC",
+      "loc": "4530 CARNABY ST",
+      "city": "KENT",
+      "county": "KING",
+      "exp": "12/25/26 07:45 am",
+      "issue": "11/10/26 07:31 am",
+      "opens": []
+     }
+    ]
+   }
+  ],
+  "RIGOR BORING LLC": [
+   {
+    "date": "Monday, December 21, 2026",
+    "tickets": [
+     {
+      "ticket": "26518214",
+      "company": "RIGOR BORING LLC",
+      "loc": "27205 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "12/21/26 01:45 pm",
+      "issue": "11/06/26 02:34 pm",
+      "opens": []
+     }
+    ]
+   },
+   {
+    "date": "Sunday, December 27, 2026",
+    "tickets": [
+     {
+      "ticket": "26526671",
+      "company": "RIGOR BORING LLC",
+      "loc": "27155 11TH PL S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "12/27/26 04:45 pm",
+      "issue": "11/12/26 04:33 pm",
+      "opens": []
+     }
+    ]
+   }
+  ]
+ }
+}
