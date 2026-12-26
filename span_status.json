@@ -1,0 +1,179 @@
+{
+ "generated": "2026-12-26T02:45-08:00",
+ "rule": "done = every span in the ticket area is Fiber Placed, Ready for QC, Complete or Existing",
+ "enabled": true,
+ "tickets": {
+  "26546443": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5,
+    "Fiber Placed": 2
+   }
+  },
+  "26541576": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2,
+    "Proposed": 1
+   }
+  },
+  "26541540": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8,
+    "Proposed": 1
+   }
+  },
+  "26541539": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4
+   }
+  },
+  "26541538": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 8
+   }
+  },
+  "26541493": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 4
+   }
+  },
+  "26541492": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 5
+   }
+  },
+  "26541443": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 4,
+    "Conduit Placed": 1
+   }
+  },
+  "26541384": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "26541575": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 7,
+    "Conduit Placed": 2
+   }
+  },
+  "26541574": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 6,
+    "Conduit Placed": 1
+   }
+  },
+  "26541491": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 6,
+    "Conduit Placed": 1
+   }
+  },
+  "26535730": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6,
+    "Proposed": 1
+   }
+  },
+  "26535717": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3,
+    "Proposed": 4
+   }
+  },
+  "26535682": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2,
+    "Proposed": 3
+   }
+  },
+  "26535655": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9,
+    "Proposed": 3
+   }
+  },
+  "26534367": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2,
+    "Proposed": 6
+   }
+  },
+  "26534362": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 2,
+    "Conduit Placed": 1
+   }
+  },
+  "26534342": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Proposed": 2
+   }
+  },
+  "26534341": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3
+   }
+  },
+  "26534331": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 2,
+    "Conduit Placed": 5
+   }
+  },
+  "26534330": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 1,
+    "Conduit Placed": 4
+   }
+  },
+  "26534266": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 6,
+    "Conduit Placed": 4
+   }
+  },
+  "26531448": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "26526671": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Proposed": 2
+   }
+  }
+ },
+ "tally": {
+  "pending": 25
+ },
+ "hidden_from_expiring": []
+}
