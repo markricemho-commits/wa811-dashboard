@@ -1,0 +1,67 @@
+{
+  "system": "Argus 3.0",
+  "run_at": "2027-01-02T02:47:58-08:00",
+  "run_url": "https://github.com/markricemho-commits/Argus-3.0/actions/runs/53285983704",
+  "overall": "OK",
+  "wa": {
+    "status": "OK",
+    "pull": "success",
+    "build": "success",
+    "check": "success",
+    "tickets": 33,
+    "companies": {
+      "G&J FIBER GROUP LLC": 1,
+      "JR DRILLING SERVICES LLC": 0,
+      "RIGOR": 32,
+      "LV ELECTRIC AND PLUMBING": 0,
+      "LKL DIRECTIONAL DRILLING SER": 0,
+      "G-REED LLC": 0,
+      "SDC UTILITIES LLC": 0,
+      "NERYS UNDERGROUND": 0,
+      "JLP FIBER GROUP": 0
+    },
+    "size_mb": 26.5,
+    "problems": [],
+    "notes": [
+      "33 tickets, 2 companies, 2 city tabs, 1323 tiles",
+      "JR DRILLING SERVICES LLC: 0 tickets in the 45-day window",
+      "LV ELECTRIC AND PLUMBING: 0 tickets in the 45-day window",
+      "LKL DIRECTIONAL DRILLING SER: 0 tickets in the 45-day window",
+      "G-REED LLC: 0 tickets in the 45-day window",
+      "SDC UTILITIES LLC: 0 tickets in the 45-day window",
+      "NERYS UNDERGROUND: 0 tickets in the 45-day window",
+      "JLP FIBER GROUP: 0 tickets in the 45-day window"
+    ]
+  },
+  "tx": {
+    "status": "OK",
+    "pull": "success",
+    "build": "success",
+    "check": "success",
+    "tickets": 376,
+    "companies": {
+      "G-REED LLC": 83,
+      "LV ELECTRIC AND PLUMBING": 15,
+      "G&J FIBER GROUP": 262,
+      "SDC UTILITIES LLC": 7,
+      "NERYS UNDERGROUND": 9,
+      "RIGOR BORING": 0,
+      "LKL DIRECTIONAL DRILLING": 0,
+      "JLP FIBER GROUP": 0
+    },
+    "size_mb": 16.07,
+    "problems": [],
+    "notes": [
+      "376 tickets, 1124 tiles"
+    ]
+  },
+  "problems": [],
+  "wa811": {
+    "status": "ok",
+    "detail": "33 tickets pulled, dashboard built and checked by Argus 3.0"
+  },
+  "tx811": {
+    "status": "ok",
+    "detail": "376 tickets pulled, dashboard built and checked by Argus 3.0"
+  }
+}

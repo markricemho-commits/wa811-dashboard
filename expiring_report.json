@@ -1,0 +1,265 @@
+{
+ "meta": {
+  "generated": "January 2, 2027",
+  "window": "January 2, 2027 – January 12, 2027",
+  "doc_date": "01-02-2027",
+  "days": 10,
+  "work_complete_hidden": 0
+ },
+ "report": {
+  "G&J FIBER GROUP LLC": [],
+  "RIGOR BORING LLC": [
+   {
+    "date": "Saturday, January 2, 2027",
+    "tickets": [
+     {
+      "ticket": "26534266",
+      "company": "RIGOR BORING LLC",
+      "loc": "27626 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/02/27 07:00 pm",
+      "issue": "11/18/26 06:48 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26534330",
+      "company": "RIGOR BORING LLC",
+      "loc": "926 278TH PL",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/02/27 10:45 pm",
+      "issue": "11/18/26 10:31 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26534331",
+      "company": "RIGOR BORING LLC",
+      "loc": "27917 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/02/27 10:45 pm",
+      "issue": "11/18/26 10:31 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26534341",
+      "company": "RIGOR BORING LLC",
+      "loc": "710 280TH ST",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/02/27 11:15 pm",
+      "issue": "11/18/26 11:09 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26534342",
+      "company": "RIGOR BORING LLC",
+      "loc": "281ST ST",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/02/27 11:15 pm",
+      "issue": "11/18/26 11:09 pm",
+      "opens": []
+     }
+    ]
+   },
+   {
+    "date": "Sunday, January 3, 2027",
+    "tickets": [
+     {
+      "ticket": "26534362",
+      "company": "RIGOR BORING LLC",
+      "loc": "27731 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 06:45 am",
+      "issue": "11/19/26 06:35 am",
+      "opens": []
+     },
+     {
+      "ticket": "26534367",
+      "company": "RIGOR BORING LLC",
+      "loc": "28109 9TH PL S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 07:00 am",
+      "issue": "11/19/26 06:47 am",
+      "opens": []
+     },
+     {
+      "ticket": "26535655",
+      "company": "RIGOR BORING LLC",
+      "loc": "920 280TH ST",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 04:30 pm",
+      "issue": "11/19/26 04:23 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26535682",
+      "company": "RIGOR BORING LLC",
+      "loc": "28108 8TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 04:45 pm",
+      "issue": "11/19/26 04:32 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26535717",
+      "company": "RIGOR BORING LLC",
+      "loc": "28020 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 05:00 pm",
+      "issue": "11/19/26 04:51 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26535730",
+      "company": "RIGOR BORING LLC",
+      "loc": "920 280TH ST",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/03/27 05:15 pm",
+      "issue": "11/19/26 05:00 pm",
+      "opens": []
+     }
+    ]
+   },
+   {
+    "date": "Friday, January 8, 2027",
+    "tickets": [
+     {
+      "ticket": "26541384",
+      "company": "RIGOR BORING LLC",
+      "loc": "27305 10TH PL S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 04:00 pm",
+      "issue": "11/24/26 03:49 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541443",
+      "company": "RIGOR BORING LLC",
+      "loc": "27425 8TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 04:15 pm",
+      "issue": "11/24/26 04:05 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541491",
+      "company": "RIGOR BORING LLC",
+      "loc": "27465 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 04:45 pm",
+      "issue": "11/24/26 04:37 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26541492",
+      "company": "RIGOR BORING LLC",
+      "loc": "1124 276TH PL",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 04:45 pm",
+      "issue": "11/24/26 04:37 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541493",
+      "company": "RIGOR BORING LLC",
+      "loc": "1124 276TH PL",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 04:45 pm",
+      "issue": "11/24/26 04:37 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541538",
+      "company": "RIGOR BORING LLC",
+      "loc": "27611 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:15 pm",
+      "issue": "11/24/26 05:03 pm",
+      "opens": [
+       "DESMOI01 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541539",
+      "company": "RIGOR BORING LLC",
+      "loc": "27308 10TH PL S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:15 pm",
+      "issue": "11/24/26 05:03 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541540",
+      "company": "RIGOR BORING LLC",
+      "loc": "27331 10TH PL S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:15 pm",
+      "issue": "11/24/26 05:03 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     },
+     {
+      "ticket": "26541574",
+      "company": "RIGOR BORING LLC",
+      "loc": "27625 10TH AVE S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:45 pm",
+      "issue": "11/24/26 05:33 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26541575",
+      "company": "RIGOR BORING LLC",
+      "loc": "902 277TH ST",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:45 pm",
+      "issue": "11/24/26 05:33 pm",
+      "opens": []
+     },
+     {
+      "ticket": "26541576",
+      "company": "RIGOR BORING LLC",
+      "loc": "27242 MARINE VIEW DR S",
+      "city": "DES MOINES",
+      "county": "KING",
+      "exp": "01/08/27 05:45 pm",
+      "issue": "11/24/26 05:33 pm",
+      "opens": [
+       "QLNWA16 (Not yet responded)"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
